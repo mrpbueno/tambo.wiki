@@ -1,1 +1,2 @@
 Tambo wiki!
+***
