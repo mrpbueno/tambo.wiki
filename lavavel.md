@@ -1,7 +1,4 @@
-* Crianção do projeto Tambo
-
+* Crianção do projeto Tambo<br>
 `composer create-project laravel/laravel tambo --prefer-dist
-
-* Nome da aplicação
-
+* Nome da aplicação<br>
 `php artisan app:name tambo`
