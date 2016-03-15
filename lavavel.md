@@ -3,5 +3,6 @@
 * Nome da aplicação<br>
 `php artisan app:name tambo`
 * Sistema de autenticação<br>
+`php artisan migrate`<br>
 `php artisan make:auth`
-`php artisan migrate`
+
